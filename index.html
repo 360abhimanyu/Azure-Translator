@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Azure Translator App</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>🌍 Azure Translator</h1>
+
+  <div class="credentials">
+    <input type="text" id="key" placeholder="Enter Azure Key">
+    <input type="text" id="region" placeholder="Enter Region (e.g. centralindia)">
+  </div>
+
+  <textarea id="inputText" placeholder="Enter text to translate..."></textarea>
+
+  <h3>Select Languages (Max 5)</h3>
+
+  <div class="languages">
+    <label><input type="checkbox" value="hi"> 🇮🇳 Hindi</label>
+    <label><input type="checkbox" value="fr"> 🇫🇷 French</label>
+    <label><input type="checkbox" value="es"> 🇪🇸 Spanish</label>
+    <label><input type="checkbox" value="de"> 🇩🇪 German</label>
+    <label><input type="checkbox" value="ja"> 🇯🇵 Japanese</label>
+    <label><input type="checkbox" value="zh-Hans"> 🇨🇳 Chinese</label>
+    <label><input type="checkbox" value="ar"> 🇸🇦 Arabic</label>
+  </div>
+
+  <button onclick="translateText()">Translate</button>
+
+  <div id="output"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
